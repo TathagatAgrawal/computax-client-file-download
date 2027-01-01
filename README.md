@@ -4,6 +4,12 @@ ITR Fetch copies a client's `ITRV_<id>.pdf` and `Computation_<id>_<year>_<n>.pdf
 
 The design is in [docs/plan.html](docs/plan.html).
 
+## Screenshots
+
+![ITR Fetch with a client, Asha Verma, chosen from a fuzzy search, four of her five years selected, and the destination folder shown before the Copy files button.](docs/screenshots/app.webp)
+
+*The app after choosing a client and years. The folder it reads holds invented sample clients, not real ones.*
+
 ## Using it
 
 1. Download the file for your computer from the [Releases](../../releases) page:
